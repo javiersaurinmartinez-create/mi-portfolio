@@ -1,0 +1,298 @@
+/*====== GENERAL =======*/
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0px;
+  padding: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: #0f172a;
+  background:#dfdddd ;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.2;
+  text-align: justify;
+}
+
+#contenido {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+a {
+  color: #0f172a;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #bdb10f;
+}
+
+
+/*======== HEADER/CABECERA =========*/
+
+.cabecera {
+  background:rgb(252, 245, 236,0.8) ;
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  backdrop-filter: blur(5px);
+  z-index: 10;
+  border: 2px solid #bdb10f;
+  padding: 0.5rem 1rem;
+}
+
+.cabecera div {
+  height: 12px;
+  width: 3px;
+  margin: 0px;
+}
+
+.cabecera ul{
+  list-style: none;
+  padding: 0;
+  margin: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 230px;
+  text-align: center;
+  font-size: 1rem;
+}
+
+.cabecera h1 {
+  text-align: center;
+  margin: 20px;
+  padding: 0;
+  position: relative;
+  top: 0;
+}
+
+.cabecera button {
+  display: none;
+}
+
+.logo {
+  width:  35px;
+  height: 35px;
+  font-weight: 800;
+  text-align: left !important;
+  margin: 15px;
+}
+
+.logo span {
+  color: #bdb10f;
+}
+
+/*======= SECCIÓN SOBRE MI ==========*/
+#sobre-mi {
+  text-align: justify;
+}
+
+.foto-propia {
+  margin: 10px 0;
+  text-align: center;
+}
+
+.foto-propia img {
+  height: 200px;
+  width: 200px;
+  object-fit: cover;
+  border-radius: 100%;
+  border: 3px solid #bdb10f;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.9);
+  transition: transform 0.6s ease;
+}
+
+/*========= SECCIÓN PROYECTOS =======*/
+.card {
+  display: inline-block;
+  padding: 20px;
+  background: rgb(252, 245, 236,0.8);
+  border-radius: 10px;
+  border: 2px solid #bdb10f;
+  text-align: center;
+  margin: 10px;
+}
+
+.foto-html {
+  height: 200px;
+  width: 200px;
+}
+
+.card button {
+  display: flex;
+  background-color: none;
+  color: #0f172a;
+  border: 2px solid #bdb10f;
+}
+
+/*======= SECCIÓN CONTACTO =======*/
+form input {
+  border-radius: 30px;
+  height: 30px;
+  border: 2px solid #bdb10f;
+  width: 100%;
+}
+
+form button {
+  background: #bdb10f;
+  border: 2px solid;
+  border-radius: 30px;
+  width: 100px;
+  height: 30px;
+  cursor: pointer;
+}
+
+fieldset {
+  background: #fff;
+}
+
+/*======= FOOTER =======*/
+footer {
+  color: #ffffff;
+  background:rgba(26, 25, 25, 0.8);
+  font-size: 15opx;
+  font-family: system-ui, sans-serif;
+  border: 2px solid #bdb10f;
+  padding: 30px;
+  width: 100vw;
+  display: flex;
+  flex-direction:row;
+  justify-content: center;
+  gap: 20px;
+}
+
+footer li {
+  list-style: none;
+  color: #fff;
+}
+
+footer a {
+  color: #fff;
+}
+
+footer a:hover {
+  color: #bdb10f;
+}
+
+.volverarriba {
+  background: #bdb10f;
+  border: 2px solid;
+  border-radius: 75%;
+  width: 30px;
+  height: 30px;
+  justify-content: right;
+}
+
+/*========= RESPONSIVIDAD==========*/
+
+/*=== Móviles y dispositivos modernos  ===*/
+@media (max-width: 768px) {
+
+  /* Header */
+  .cabecera {
+    height: auto;
+    padding: 0.2rem;
+    flex-direction: column; 
+    text-align: justify;
+    width: 100%;
+  }
+
+  .cabecera div {
+    height: 50px; 
+    margin-bottom: 0.5rem;
+  }
+
+  .cabecera ul {
+    display: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    flex-direction: column;
+  }
+
+  .cabecera nav a {
+    font-size: 0.9rem;
+    padding: 0.3rem 0.5rem;
+  }
+
+  .cabecera button {
+    display: block;
+    font-size: 30px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding-left: 445px;
+  }
+
+  .cabecera .active ul {
+    display: flex;
+  }
+
+
+  /* Seccion: Sobre mi */
+  .sobre-mi {
+    text-align: center;
+    padding: 1rem;
+  }
+
+
+  /* Tarjetas */
+  .card {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .card {
+    width: 90%; 
+    text-align: center;
+  }
+
+  /* Formulario de contacto */
+  form {
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  form input,
+  form textarea {
+    width: 100%;
+    font-size: 1rem;
+  }
+
+  form button {
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+
+  /* Footer */
+  footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.5rem;
+    width: 100%;
+  }
+
+  footer p {
+    margin: 0;
+  }
+}
+
+
+
+
+ 
