@@ -1,1 +1,1 @@
-Portfolio profesional conectado a mi perfil de GITHUB 
+Portfolio profesional conectado a mi perfil de GITHUB (en proceso de desarrollo).
